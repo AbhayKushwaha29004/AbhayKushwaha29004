@@ -132,21 +132,24 @@ Currently:
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=AbhayKushwaha29004&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=AbhayKushwaha29004&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=8" width="100%" />
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+## ⚡ Quick Facts
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbhayKushwaha29004/AbhayKushwaha29004/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbhayKushwaha29004/AbhayKushwaha29004/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/AbhayKushwaha29004/AbhayKushwaha29004/output/github-snake.svg" />
-</picture>
+```text
+🔭  Currently building    →  AI Content Moderation Platform (6 ML Classifiers)
+🚆  Past Experience       →  Summer Intern @ RDSO, Ministry of Railways, Govt. of India
+🎓  University            →  VIT Bhopal University
+🧠  Specialization        →  Machine Learning, Computer Vision, NLP
+🌍  Location              →  India
+⚡  Fun Fact              →  I debug neural networks for breakfast 🥞
+```
 
 </div>
 
